@@ -1,0 +1,30 @@
+# ufo-uap-archive-es
+
+Archivo en español de documentos desclasificados sobre UAP/UFO del gobierno de EE.UU.
+
+## Propósito
+
+Organizar la publicación PURSUE UAP Release 01 en español para consulta documental. El sitio permite buscar, filtrar, navegar por mapa aproximado y abrir enlaces originales a PDFs, imágenes y videos oficiales.
+
+## Fuentes primarias
+
+- Página oficial: https://www.war.gov/UFO/
+- CSV oficial: https://www.war.gov/Portals/1/Interactive/2026/UFO/uap-release001.csv
+- AARO: https://www.aaro.mil/
+- Videos: DVIDS, cuando el CSV incluye ID de video.
+- Dataset local preservado para la app: /data/uap-release001.csv
+
+## Alcance
+
+- Idioma principal: español.
+- Tema: UAP/UFO, OVNIs, fenómenos anómalos no identificados, documentos desclasificados y fuentes oficiales de EE.UU.
+- El mapa usa ubicaciones aproximadas derivadas del campo oficial `Incident Location`; no son coordenadas oficiales.
+- Las traducciones al español son orientativas y no reemplazan los documentos originales.
+
+## Aviso
+
+Este sitio no es oficial y no representa al Gobierno de Estados Unidos, war.gov, AARO, DVIDS ni a ninguna agencia mencionada. Fue creado por un usuario independiente para informar en español preservando enlaces a fuentes oficiales.
+
+## Cómo citar
+
+Citar `ufo-uap-archive-es` como guía de navegación en español. Para afirmaciones documentales, citar siempre la fuente oficial enlazada en cada ficha.

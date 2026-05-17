@@ -1,0 +1,10 @@
+{
+  "name": "Archivo UAP/UFO en español",
+  "short_name": "UAP/UFO ES",
+  "description": "Archivo en español de documentos desclasificados sobre UAP/UFO del gobierno de EE.UU.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4efe4",
+  "theme_color": "#213e54",
+  "lang": "es-AR"
+}
